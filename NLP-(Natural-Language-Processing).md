@@ -9,7 +9,7 @@ Challenges in natural language processing frequently involve speech recognition,
 [For more information](https://en.wikipedia.org/wiki/Natural_language_processing)
 
 # 1. Grammar-Spell-Punctation-Corrector-ENG Project
-[Project Link](https://github.com/Dodger22/NLP-Natural-Language-Processing-/blob/main/Grammar-Spell-Punctation-Corrector-ENG.ipynb)
+[Project Code](https://github.com/Dodger22/NLP-Natural-Language-Processing-/blob/main/Grammar-Spell-Punctation-Corrector-ENG.ipynb)
 ### 1. Grammar Corrector
 ![Resim1](https://user-images.githubusercontent.com/88277713/157423923-0f82e214-58fe-43a5-8129-690db1a1e5a2.png)
 
@@ -25,12 +25,12 @@ Punctuation (or sometimes interpunction) is the use of spacing, conventional sig
 ![Resim3](https://user-images.githubusercontent.com/88277713/157428683-283ae4d9-274e-42fb-88f2-48ee73976496.png)
 
 # 2. Style Former-ENG Project
-[Project Link](https://github.com/Dodger22/NLP-Natural-Language-Processing-/blob/main/SpellingChecker2TR-ENG.ipynb)
+[Project Code](https://github.com/Dodger22/NLP-Natural-Language-Processing-/blob/main/SpellingChecker2TR-ENG.ipynb)
 ![Resim3](https://user-images.githubusercontent.com/88277713/157429750-8be8de42-ef1e-44ed-b12e-2b3f2f83790a.png)
 ![Resim5](https://user-images.githubusercontent.com/88277713/157429769-7c292096-6ea1-4824-9fe6-51f949dbf781.png)
 
 # 3. Spell Checker 2 TR-ENG Project
-[Project Link](https://github.com/Dodger22/NLP-Natural-Language-Processing-/blob/main/StyleFormer-ENG.ipynb)
+[Project Code](https://github.com/Dodger22/NLP-Natural-Language-Processing-/blob/main/StyleFormer-ENG.ipynb)
 ![Resim6](https://user-images.githubusercontent.com/88277713/157430058-688feb4a-78ff-4c16-8ce8-39b27e46d3bc.png)
 
 
