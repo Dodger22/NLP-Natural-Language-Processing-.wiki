@@ -22,3 +22,8 @@ Punctuation (or sometimes interpunction) is the use of spacing, conventional sig
 
 ### 3. Spell Checker
 ![Resim3](https://user-images.githubusercontent.com/88277713/157428683-283ae4d9-274e-42fb-88f2-48ee73976496.png)
+
+# 2. STYLE FORMER
+![Resim3](https://user-images.githubusercontent.com/88277713/157429750-8be8de42-ef1e-44ed-b12e-2b3f2f83790a.png)
+![Resim5](https://user-images.githubusercontent.com/88277713/157429769-7c292096-6ea1-4824-9fe6-51f949dbf781.png)
+
