@@ -6,4 +6,4 @@ Natural language processing (NLP) is a subfield of linguistics, computer science
 
 Challenges in natural language processing frequently involve speech recognition, natural language understanding, and natural language generation. 
 
-For more information. [https://en.wikipedia.org/wiki/Natural_language_processing]
+[For more information](https://en.wikipedia.org/wiki/Natural_language_processing)
