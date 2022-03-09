@@ -30,6 +30,13 @@ Punctuation (or sometimes interpunction) is the use of spacing, conventional sig
 ![Resim5](https://user-images.githubusercontent.com/88277713/157429769-7c292096-6ea1-4824-9fe6-51f949dbf781.png)
 
 # 3. Spell Checker 2 TR-ENG Project
+
+A different method  tried for word prediction.
+Data with English words taken from Github [https://github.com/dwyl/english-words]
+In order to divide the words into letters and make predictions according to possible wrong word errors, each letter of the words was replaced with other letters in the alphabet, and the model's prediction capacity was tried to be increased.
+The good thing about the  model is that it offers options and there is a chance to choose the right word.
+
+
 [Project Code](https://github.com/Dodger22/NLP-Natural-Language-Processing-/blob/main/StyleFormer-ENG.ipynb)
 ![Resim6](https://user-images.githubusercontent.com/88277713/157430058-688feb4a-78ff-4c16-8ce8-39b27e46d3bc.png)
 
